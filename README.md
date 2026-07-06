@@ -112,24 +112,37 @@ Include screenshots of the following:
 * Main Menu
   
 * Add Full-Time Employee
+  
   <img width="656" height="356" alt="image" src="https://github.com/user-attachments/assets/cd3ef2a4-ae27-4fae-9155-fe728a74a7dd" />
 
+
 * Add Part-Time Employee
+
   <img width="660" height="364" alt="image" src="https://github.com/user-attachments/assets/9540fa1f-9a52-4378-a9f0-e6166157d6bd" />
 
+
 * View Employees
+
   <img width="644" height="363" alt="image" src="https://github.com/user-attachments/assets/6d83865d-9c6b-4864-830b-5cc19cc0c53b" />
 
+
 * Search Employee
+
   <img width="603" height="285" alt="image" src="https://github.com/user-attachments/assets/233b009c-c0b9-4475-ae9a-d729a383ccdd" />
 
+
 * Calculate Salary
+
   <img width="589" height="241" alt="image" src="https://github.com/user-attachments/assets/4a95aa80-ac4e-4574-88f2-ed3b43cf85f3" />
 
+
 * Delete Employee
+
   <img width="579" height="291" alt="image" src="https://github.com/user-attachments/assets/666b8420-bc7a-4058-96e2-fd602bbd86c0" />
 
+
 * Exit Screen
+
   <img width="576" height="257" alt="image" src="https://github.com/user-attachments/assets/645ef667-cc08-41f3-b7a7-34341a45506d" />
 
 
